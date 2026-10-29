@@ -1,0 +1,5 @@
+sentence-transformers
+sqlalchemy
+psycopg2-binary
+pgvector
+numpy
